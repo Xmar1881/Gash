@@ -1,8 +1,6 @@
 module github.com/Xmar1881/Gash
 
-go 1.26.0
-
-toolchain go1.27.3
+go 1.27.5
 
 require (
 	github.com/chromedp/cdproto v0.157.8
